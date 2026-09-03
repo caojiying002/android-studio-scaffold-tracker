@@ -37,7 +37,7 @@
    - `README.md`
 2. Android Studio → **New Project**，按上方「固定的向导选项」填写，Finish
 3. 等待首次 Gradle Sync 完成，**不做任何手动改动**
-4.（可选）编译一次 debug APK 验证模板可用，然后 **Build → Clean Project** 清除编译产物
+4. （可选）编译一次 debug APK 验证模板可用，然后 **Build → Clean Project** 清除编译产物
 5. 更新 `.android-studio-version`（内容为 About 对话框「Copy and Close」的文本）
 6. 在下方版本历史表格中追加一行（可选，`git log` 本身即是最准确的记录）
 7. `git add -A` 后检查 `git status`，确认没有意外文件，然后提交
