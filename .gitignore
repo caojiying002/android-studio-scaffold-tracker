@@ -13,3 +13,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# 以下由本仓库手工添加（非 Android Studio 生成）：
+# 忽略整个 .idea/。这些文件由 Android Studio 在不同时机陆续写入（VCS 集成、
+# 运行配置、打开文件等），且 AS 会在后台自动 git add，抓取时机不同就会产生
+# 与 Android Studio 版本无关的噪声 diff。
+/.idea/
